@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<SplitPane dividerPositions="0.35" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controller.PainelNovoController">
+    <items>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0" style="-fx-background-color: #f0f0f0;">
+            <children>
+                <VBox alignment="TOP_CENTER" layoutX="34.0" layoutY="38.0" prefHeight="598.0" prefWidth="346.0" spacing="20.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <padding>
+                        <Insets bottom="20.0" left="20.0" right="20.0" top="30.0" />
+                    </padding>
+                    <children>
+                        <Label text="SISTEMA DIGITAL">
+                            <font>
+                                <Font name="System Bold" size="24.0" />
+                            </font>
+                        </Label>
+                        <Separator prefWidth="200.0" />
+                        <Label text="Lista de Voos (Objetos):" />
+                        <ListView fx:id="listaVoosModernos" prefHeight="350.0" prefWidth="306.0" />
+                        <Button fx:id="btnAtualizar" mnemonicParsing="false" onAction="#atualizar" prefHeight="45.0" prefWidth="306.0" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;" text="TRANSMITIR PARA O PAINEL" />
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0" style="-fx-background-color: #121212;">
+            <children>
+                <VBox alignment="TOP_CENTER" layoutX="104.0" layoutY="73.0" prefHeight="598.0" prefWidth="646.0" spacing="15.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <padding>
+                        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+                    </padding>
+                    <children>
+                        <Label text="INTERNATIONAL DEPARTURES" textFill="#ffcc00">
+                            <font>
+                                <Font name="Courier New Bold" size="30.0" />
+                            </font>
+                        </Label>
+                        <HBox spacing="20.0">
+                            <children>
+                                <Label prefWidth="80.0" text="TIME" textFill="#888888">
+                                    <font>
+                                        <Font name="Courier New" size="18.0" />
+                                    </font>
+                                </Label>
+                                <Label prefWidth="200.0" text="DESTINATION" textFill="#888888">
+                                    <font>
+                                        <Font name="Courier New" size="18.0" />
+                                    </font>
+                                </Label>
+                                <Label prefWidth="150.0" text="STATUS" textFill="#888888">
+                                    <font>
+                                        <Font name="Courier New" size="18.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                            <VBox.margin>
+                                <Insets top="10.0" />
+                            </VBox.margin>
+                        </HBox>
+                        <Separator opacity="0.3" prefWidth="200.0" />
+
+                        <VBox fx:id="containerDasLinhas" prefHeight="400.0" prefWidth="100.0" spacing="10.0" />
+
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+    </items>
+</SplitPane>
